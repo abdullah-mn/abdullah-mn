@@ -1,16 +1,13 @@
-## Hi there 👋
+## 👋 Hi, I'm Abdullah
 
-<!--
-**abdullah-mn/abdullah-mn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Software Engineer | ⚙ Backend Developer | 🤖 AI/ML Enthusiast <br>
+🗺 Colombo, Sri Lanka
 
-Here are some ideas to get you started:
+🚀 Passionate about building scalable systems and clean architecture
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠 Tech Stack
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,express,fastapi,tailwind,mysql,postgres,mongodb,git,postman,jest,docker,linux&perline=11" />
+
